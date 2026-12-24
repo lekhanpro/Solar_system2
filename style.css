@@ -137,31 +137,31 @@ Jamie Coulter
    cursor: pointer;
  }
  body label.mercury > .preview {
-   background: url("https://www.solarsystemscope.com/images/textures/full/2k_makemake_fictional.jpg") !important;
+   background: url("textures/mercury.jpg") !important;
  }
  body label.venus > .preview {
-   background: url("https://nasa3d.arc.nasa.gov/shared_assets/images/ven0aaa2/ven0aaa2-copy-428-321.jpg") !important;
+   background: url("textures/venus.jpg") !important;
  }
  body label.earth > .preview {
-   background: url("https://img00.deviantart.net/04ef/i/2009/114/3/e/new_earth_texture_map_by_lightondesigns.jpg") !important;
+   background: url("textures/earth.jpg") !important;
  }
  body label.mars > .preview {
-   background: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/mars_texture.jpg") !important;
+   background: url("textures/mars.jpg") !important;
  }
  body label.jupiter > .preview {
-   background: url("https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA07782_hires.jpg") !important;
+   background: url("textures/jupiter.jpg") !important;
  }
  body label.saturn > .preview {
-   background: url("https://www.solarsystemscope.com/images/textures/full/2k_saturn.jpg") !important;
+   background: url("textures/saturn.jpg") !important;
  }
  body label.uranus > .preview {
-   background: url("https://img00.deviantart.net/957c/i/2017/165/4/9/uranus_texture_map_by_jcpag2010-db7yjwb.png") !important;
+   background: url("textures/uranus.jpg") !important;
  }
  body label.neptune > .preview {
-   background: url("https://img00.deviantart.net/f068/i/2017/165/b/c/neptune_texture_map_by_jcpag2010-dbcjcv5.png") !important;
+   background: url("textures/neptune.jpg") !important;
  }
  body label.pluto > .preview {
-   background: url("https://pre00.deviantart.net/4677/th/pre/f/2015/314/4/e/pluto_map__2015_nov_10__by_snowfall_the_cat-d918tlb.png") !important;
+   background: url("textures/pluto.jpg") !important;
  }
  body label.menu {
    color: white;
@@ -1820,15 +1820,15 @@ Jamie Coulter
    opacity: 0;
  }
  body .solar_systm .planet.mercury {
-   background: url("https://www.solarsystemscope.com/images/textures/full/2k_makemake_fictional.jpg");
+   background: url("textures/mercury.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px rgba(188, 143, 127, 0.6);
  }
  body .solar_systm .planet.venus {
-   background: url("https://nasa3d.arc.nasa.gov/shared_assets/images/ven0aaa2/ven0aaa2-copy-428-321.jpg");
+   background: url("textures/venus.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px #ffcb9c inset, 0 0px 23px 4px #ffcb9c inset, 0 -10px 130px #b85a07;
  }
  body .solar_systm .planet.earth {
-   background: url("https://img00.deviantart.net/04ef/i/2009/114/3/e/new_earth_texture_map_by_lightondesigns.jpg");
+   background: url("textures/earth.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px #8cbaff inset, 0 0px 23px 4px #8cbaff inset, 0 -10px 130px #7894a9;
  }
  body .solar_systm .planet.earth .trajectory.m {
@@ -1841,7 +1841,7 @@ Jamie Coulter
    left: 800px;
    top: -160px;
    transform: scale(0.45);
-   background: url("https://img2.cgtrader.com/items/702173/682fad2a11/92k-moon-color-map-3d-model.jpg");
+   background: url("textures/moon.jpg");
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -1849,7 +1849,7 @@ Jamie Coulter
    color: #26daaa;
  }
  body .solar_systm .planet.mars {
-   background: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/217233/mars_texture.jpg");
+   background: url("textures/mars.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px #e86363 inset, 0 0px 23px 4px #e86363 inset, 0 -10px 130px #6b261a;
  }
  body .solar_systm .planet.mars .moon h3 {
@@ -1859,7 +1859,7 @@ Jamie Coulter
    left: 900px;
    top: -100px;
    transform: scale(0.45);
-   background: url("https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA07782_hires.jpg");
+   background: #a8937c;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -1879,12 +1879,12 @@ Jamie Coulter
    left: 100px;
    top: -160px;
    transform: scale(0.5);
-   background: url("https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA07782_hires.jpg");
+   background: #8f8177;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
  body .solar_systm .planet.jupiter {
-   background: url("https://www.jpl.nasa.gov/spaceimages/images/largesize/PIA07782_hires.jpg");
+   background: url("textures/jupiter.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px rgba(188, 143, 127, 0.6);
  }
  body .solar_systm .planet.jupiter .moon h3 {
@@ -1912,7 +1912,7 @@ Jamie Coulter
    left: 100px;
    top: -100px;
    transform: scale(0.4);
-   background: url("http://stevealbers.net/albers/sos/jupiter/io/io_rgb_cyl.jpg");
+   background: #c9a94f url("https://stevealbers.net/albers/sos/jupiter/io/io_rgb_cyl.jpg");
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -1920,7 +1920,7 @@ Jamie Coulter
    left: 400px;
    top: -210px;
    transform: scale(0.45);
-   background: url("http://i.imgur.com/ZZBiHOH.jpg");
+   background: #b9a78f url("https://i.imgur.com/ZZBiHOH.jpg");
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -1928,12 +1928,12 @@ Jamie Coulter
    left: 900px;
    top: -70px;
    transform: scale(0.4);
-   background: url("https://vignette.wikia.nocookie.net/planet-texture-maps/images/1/14/Ganymede.jpg/revision/latest?cb=20180104001948");
+   background: #9a8d7f;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
  body .solar_systm .planet.saturn {
-   background: url("https://www.solarsystemscope.com/images/textures/full/2k_saturn.jpg");
+   background: url("textures/saturn.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px rgba(188, 143, 127, 0.6);
  }
  body .solar_systm .planet.saturn .moon h3 {
@@ -1961,7 +1961,7 @@ Jamie Coulter
    left: 100px;
    top: -100px;
    transform: scale(0.4);
-   background: url("https://pre00.deviantart.net/bea3/th/pre/i/2017/057/7/f/titan_texture_map_8k_by_fargetanik-db0f8m0.png");
+   background: #d9a441;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -1969,7 +1969,7 @@ Jamie Coulter
    left: 400px;
    top: -210px;
    transform: scale(0.45);
-   background: url("https://www.jpl.nasa.gov/spaceimages/images/wallpaper/PIA12577-640x350.jpg");
+   background: #c9c7c3;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -1977,12 +1977,12 @@ Jamie Coulter
    left: 900px;
    top: -70px;
    transform: scale(0.4);
-   background: url("https://img.purch.com/w/660/aHR0cDovL3d3dy5zcGFjZS5jb20vaW1hZ2VzL2kvMDAwLzA0NC8yMzkvb3JpZ2luYWwvZW5jZWxhZHVzLW1hcC1jYXNzaW5pLmpwZw==");
+   background: #e8eef2;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
  body .solar_systm .planet.uranus {
-   background: url("https://img00.deviantart.net/957c/i/2017/165/4/9/uranus_texture_map_by_jcpag2010-db7yjwb.png");
+   background: url("textures/uranus.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px rgba(127, 188, 171, 0.6);
  }
  body .solar_systm .planet.uranus .moon h3 {
@@ -2010,7 +2010,7 @@ Jamie Coulter
    left: 100px;
    top: -100px;
    transform: scale(0.4);
-   background: url("http://celestia.simulatorlabbs.com/CelSL/textures/medres/miranda.jpg");
+   background: #a9adb0;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -2018,7 +2018,7 @@ Jamie Coulter
    left: 400px;
    top: -210px;
    transform: scale(0.45);
-   background: url("http://celestia.freedoors.org/Celestia-Doors/textures/medres/ariel.jpg");
+   background: #b8b2ab;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -2026,12 +2026,12 @@ Jamie Coulter
    left: 900px;
    top: -70px;
    transform: scale(0.4);
-   background: url("http://celestia.freedoors.org/Celestia-Doors/textures/medres/titania.jpg");
+   background: #77767a;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
  body .solar_systm .planet.neptune {
-   background: url("https://www.solarsystemscope.com/images/textures/full/2k_neptune.jpg");
+   background: url("textures/neptune.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px #2d4153;
  }
  body .solar_systm .planet.neptune .moon h3 {
@@ -2059,7 +2059,7 @@ Jamie Coulter
    left: 100px;
    top: -100px;
    transform: scale(0.4);
-   background: url("https://img00.deviantart.net/b934/i/2016/198/b/0/triton_texture_map_14k_by_fargetanik-daac9tm.png");
+   background: #d3bfb4;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -2067,7 +2067,7 @@ Jamie Coulter
    left: 400px;
    top: -210px;
    transform: scale(0.45);
-   background: url("http://2.bp.blogspot.com/-NrsDNbSk8TU/VKmLHdOgw0I/AAAAAAAAHvY/dod1Kqv2Ta8/s1600/NereidTxt2.jpg");
+   background: #6f6c69;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
@@ -2075,12 +2075,12 @@ Jamie Coulter
    left: 900px;
    top: -70px;
    transform: scale(0.4);
-   background: url("http://4.bp.blogspot.com/-3eyaVs4az74/VKmMpLo6FYI/AAAAAAAAHvs/zK5NTllQYnk/s1600/NereidTxt.jpg");
+   background: #8d8d90;
    z-index: -1;
    box-shadow: 0px -30px 30px 10px black inset;
  }
  body .solar_systm .planet.pluto {
-   background: url("https://pre00.deviantart.net/4677/th/pre/f/2015/314/4/e/pluto_map__2015_nov_10__by_snowfall_the_cat-d918tlb.png");
+   background: url("textures/pluto.jpg");
    box-shadow: 0 -590px 150px black inset, 0 0px 130px 40px rgba(234, 205, 199, 0.6) inset, 0 0px 23px 4px rgba(234, 205, 199, 0.6) inset, 0 -10px 130px #2d4153;
  }
  body .solar_systm .planet_description {
