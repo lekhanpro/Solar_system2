@@ -2343,12 +2343,35 @@ Jamie Coulter
    body label.closeBig::after {
      font-size: 16px;
    }
+   /* the menu sits behind the narrow Back strip, so hide it while a panel is open */
+   body:has(.read[id^=read]:checked) label.menu,
+   body:has(.read[id^=read]:checked) input[name=planet] {
+     opacity: 0 !important;
+   }
  }
 
  /* phones: tighter menu rows so the menu ends above the planet text */
  @media (max-width: 700px) and (max-height: 860px) {
    body {
      --menu-row: 34px;
+   }
+ }
+
+ /* phones held sideways: keep the whole menu on screen */
+ @media (max-height: 480px) {
+   body {
+     --menu-row: 34px;
+   }
+   body label.menu {
+     left: 20px;
+     margin-top: 82px;
+   }
+   body .solar_systm .planet_description {
+     width: calc(100vw - 340px);
+   }
+   body .solar_systm .planet_description p {
+     line-height: 18px;
+     letter-spacing: 2px;
    }
  }
 
